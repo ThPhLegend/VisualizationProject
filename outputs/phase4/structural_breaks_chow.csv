@@ -1,0 +1,16 @@
+model,break_date,event_label,n_pre,n_post,chow_f_stat,p_value,significant_1pct,pre_expinf_coef,post_expinf_coef
+Treasury_Fisher,1987-01-01,TRA 1986 Effective,60,479,3.01,0.029675,False,2.42,2.587
+Treasury_Fisher,1993-01-01,OBRA 1993 Effective,132,407,0.34,0.798772,False,2.542,2.58
+Treasury_Fisher,2008-09-01,GFC / Lehman & ZLB-QE Era,320,219,6.5,0.000251,True,2.577,2.596
+Treasury_Fisher,2018-01-01,TCJA 2017 Effective,432,107,60.14,0.0,True,2.605,2.163
+Treasury_Fisher,2020-03-01,COVID Shock & Fed SMCCF,458,81,41.61,0.0,True,2.656,2.099
+Baa_Spread,1987-01-01,TRA 1986 Effective,60,479,40.65,0.0,True,-0.755,-0.401
+Baa_Spread,1993-01-01,OBRA 1993 Effective,132,407,13.85,0.0,True,-0.055,-0.313
+Baa_Spread,2008-09-01,GFC / Lehman & ZLB-QE Era,320,219,24.87,0.0,True,-0.239,-0.961
+Baa_Spread,2018-01-01,TCJA 2017 Effective,432,107,13.75,0.0,True,-0.323,-0.781
+Baa_Spread,2020-03-01,COVID Shock & Fed SMCCF,458,81,14.4,0.0,True,-0.314,-0.668
+Aaa_Spread,1987-01-01,TRA 1986 Effective,60,479,12.44,0.0,True,-0.561,-0.294
+Aaa_Spread,1993-01-01,OBRA 1993 Effective,132,407,10.0,0.0,True,-0.303,-0.191
+Aaa_Spread,2008-09-01,GFC / Lehman & ZLB-QE Era,320,219,12.56,0.0,True,-0.335,-0.551
+Aaa_Spread,2018-01-01,TCJA 2017 Effective,432,107,18.28,0.0,True,-0.345,-0.357
+Aaa_Spread,2020-03-01,COVID Shock & Fed SMCCF,458,81,11.22,0.0,True,-0.321,-0.273

@@ -1,0 +1,7 @@
+regime_scheme,regime,n_months,recession_share_pct,aaa_mean,baa_mean,dgs10_mean,expinf10yr_mean,cpi_yoy_pct_mean,real_yield_10y_exp_mean,spread_aaa_10y_mean,spread_baa_10y_mean,baa_aaa_spread_mean,fedfunds_mean,nfci_mean
+10Y Expected Inflation,Low (<2.5%),274,7.7,4.507,5.512,3.037,1.972,2.543,1.066,1.47,2.475,1.005,1.665,-0.339
+10Y Expected Inflation,Moderate (2.5%-4.0%),193,7.3,7.573,8.426,6.419,3.209,2.976,3.21,1.153,2.007,0.853,5.174,-0.454
+10Y Expected Inflation,High (>=4.0%),72,16.7,11.588,13.062,10.866,4.806,4.337,6.06,0.722,2.197,1.474,9.288,0.511
+Realized CPI YoY,Low (<2.5%),215,5.6,5.164,6.207,3.637,2.2,1.539,1.438,1.526,2.57,1.044,2.068,-0.391
+Realized CPI YoY,Moderate (2.5%-4.0%),214,4.2,7.049,7.939,5.877,2.983,3.139,2.894,1.172,2.063,0.89,4.507,-0.435
+Realized CPI YoY,High (>=4.0%),108,24.1,8.341,9.546,7.45,3.604,5.326,3.846,0.891,2.096,1.206,6.541,0.32

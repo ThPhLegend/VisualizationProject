@@ -1,0 +1,33 @@
+model,direction,date,residual_pp,era,recession,historical_context
+Treasury Fisher Model (DGS10),Largest Positive (Actual > Model),2010-12,1.095,2008-2019 GFC & ZLB/QE,0,2009–2010 Post-GFC Recovery & QE2 Steepening
+Treasury Fisher Model (DGS10),Largest Positive (Actual > Model),2023-06,1.044,2020-2023 COVID & Inflation Surge,0,2022–2023 Rapid Fed Tightening & QT Cycle
+Treasury Fisher Model (DGS10),Largest Positive (Actual > Model),1982-06,1.042,1982-1989 Volcker Disinflation,1,1982 Volcker Recession & Peak Real Rates
+Treasury Fisher Model (DGS10),Largest Positive (Actual > Model),2003-07,1.002,2001-2007 Pre-GFC Cycle,0,2003–2004 Post-Deflation-Scare Bond Repricing
+Treasury Fisher Model (DGS10),Largest Positive (Actual > Model),2003-10,0.975,2001-2007 Pre-GFC Cycle,0,2003–2004 Post-Deflation-Scare Bond Repricing
+Treasury Fisher Model (DGS10),Largest Positive (Actual > Model),2010-11,0.948,2008-2019 GFC & ZLB/QE,0,2009–2010 Post-GFC Recovery & QE2 Steepening
+Treasury Fisher Model (DGS10),Largest Positive (Actual > Model),2004-04,0.926,2001-2007 Pre-GFC Cycle,0,2003–2004 Post-Deflation-Scare Bond Repricing
+Treasury Fisher Model (DGS10),Largest Positive (Actual > Model),2009-12,0.853,2008-2019 GFC & ZLB/QE,0,2009–2010 Post-GFC Recovery & QE2 Steepening
+Treasury Fisher Model (DGS10),Largest Negative (Actual < Model),1982-10,-1.359,1982-1989 Volcker Disinflation,1,1982 Volcker Recession & Peak Real Rates
+Treasury Fisher Model (DGS10),Largest Negative (Actual < Model),2022-05,-1.08,2020-2023 COVID & Inflation Surge,0,2022–2023 Rapid Fed Tightening & QT Cycle
+Treasury Fisher Model (DGS10),Largest Negative (Actual < Model),1982-09,-0.978,1982-1989 Volcker Disinflation,1,1982 Volcker Recession & Peak Real Rates
+Treasury Fisher Model (DGS10),Largest Negative (Actual < Model),2022-06,-0.945,2020-2023 COVID & Inflation Surge,0,2022–2023 Rapid Fed Tightening & QT Cycle
+Treasury Fisher Model (DGS10),Largest Negative (Actual < Model),2021-12,-0.89,2020-2023 COVID & Inflation Surge,0,"2020–2021 COVID Shock, ZLB & Fed SMCCF Corporate Buying"
+Treasury Fisher Model (DGS10),Largest Negative (Actual < Model),2022-02,-0.838,2020-2023 COVID & Inflation Surge,0,Early 2022 Pre-Liftoff Inflation Surge
+Treasury Fisher Model (DGS10),Largest Negative (Actual < Model),2021-11,-0.794,2020-2023 COVID & Inflation Surge,0,"2020–2021 COVID Shock, ZLB & Fed SMCCF Corporate Buying"
+Treasury Fisher Model (DGS10),Largest Negative (Actual < Model),2022-04,-0.789,2020-2023 COVID & Inflation Surge,0,2022–2023 Rapid Fed Tightening & QT Cycle
+Baa Credit Spread Model,Largest Positive (Actual > Model),1983-01,1.08,1982-1989 Volcker Disinflation,0,Early 1983 Post-Recession Corporate Distress
+Baa Credit Spread Model,Largest Positive (Actual > Model),1982-12,1.068,1982-1989 Volcker Disinflation,0,1982 Volcker Recession & Peak Real Rates
+Baa Credit Spread Model,Largest Positive (Actual > Model),1983-02,1.045,1982-1989 Volcker Disinflation,0,Early 1983 Post-Recession Corporate Distress
+Baa Credit Spread Model,Largest Positive (Actual > Model),2002-10,0.997,2001-2007 Pre-GFC Cycle,0,2001–2002 Corporate Accounting Wave (Enron/WorldCom)
+Baa Credit Spread Model,Largest Positive (Actual > Model),2009-04,0.995,2008-2019 GFC & ZLB/QE,1,2008–2009 Global Financial Crisis (Lehman)
+Baa Credit Spread Model,Largest Positive (Actual > Model),1983-03,0.922,1982-1989 Volcker Disinflation,0,Early 1983 Post-Recession Corporate Distress
+Baa Credit Spread Model,Largest Positive (Actual > Model),2002-11,0.834,2001-2007 Pre-GFC Cycle,0,2001–2002 Corporate Accounting Wave (Enron/WorldCom)
+Baa Credit Spread Model,Largest Positive (Actual > Model),2009-03,0.829,2008-2019 GFC & ZLB/QE,1,2008–2009 Global Financial Crisis (Lehman)
+Baa Credit Spread Model,Largest Negative (Actual < Model),1982-06,-0.948,1982-1989 Volcker Disinflation,1,1982 Volcker Recession & Peak Real Rates
+Baa Credit Spread Model,Largest Negative (Actual < Model),1984-05,-0.92,1982-1989 Volcker Disinflation,0,1984 Treasury Spike & Continental Illinois
+Baa Credit Spread Model,Largest Negative (Actual < Model),1984-06,-0.843,1982-1989 Volcker Disinflation,0,1984 Treasury Spike & Continental Illinois
+Baa Credit Spread Model,Largest Negative (Actual < Model),1982-09,-0.787,1982-1989 Volcker Disinflation,1,1982 Volcker Recession & Peak Real Rates
+Baa Credit Spread Model,Largest Negative (Actual < Model),1982-07,-0.765,1982-1989 Volcker Disinflation,1,1982 Volcker Recession & Peak Real Rates
+Baa Credit Spread Model,Largest Negative (Actual < Model),1982-08,-0.736,1982-1989 Volcker Disinflation,1,1982 Volcker Recession & Peak Real Rates
+Baa Credit Spread Model,Largest Negative (Actual < Model),2017-12,-0.607,2008-2019 GFC & ZLB/QE,0,Late 2017 TCJA Tax-Cut Anticipation Rally
+Baa Credit Spread Model,Largest Negative (Actual < Model),2017-10,-0.593,2008-2019 GFC & ZLB/QE,0,Late 2017 TCJA Tax-Cut Anticipation Rally

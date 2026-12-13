@@ -1,0 +1,26 @@
+check_group,check_name,dependent,focus_var,coef,se_hac,p_value,ci_low_95,ci_high_95,r2,n_obs,window
+Inflation_Swap_Treasury,Primary: Cleveland Fed 10Y (EXPINF10YR),dgs10,expinf10yr,2.5732,0.0686,0.0,2.4387,2.7077,0.9859,539,1982-01..2026-11
+Inflation_Swap_Treasury,Swap: UMich 1Y Survey (MICH),dgs10,mich,-0.1593,0.1312,0.2248,-0.4165,0.0979,0.8405,538,1982-01..2026-10
+Inflation_Swap_Treasury,Swap: Realized CPI YoY,dgs10,cpi_yoy_pct,-0.0296,0.0621,0.6336,-0.1514,0.0922,0.8396,537,1982-01..2026-11
+Inflation_Swap_Treasury,"Swap: 10Y Breakeven (T10YIE, 2003+)",dgs10,t10yie,0.7219,0.4514,0.1098,-0.1628,1.6066,0.5976,287,2003-01..2026-11
+Window_Split_Treasury,Full Sample (1982-2026),dgs10,expinf10yr,2.5732,0.0686,0.0,2.4387,2.7077,0.9859,539,1982-01..2026-11
+Window_Split_Treasury,Pre-GFC (1982-2007),dgs10,expinf10yr,2.5866,0.0647,0.0,2.4598,2.7134,0.9883,312,1982-01..2007-12
+Window_Split_Treasury,Post-GFC (2008-2026),dgs10,expinf10yr,2.5997,0.3207,0.0,1.971,3.2283,0.8366,227,2008-01..2026-11
+Window_Split_Treasury,Pre-COVID (1982-2019),dgs10,expinf10yr,2.6482,0.0687,0.0,2.5135,2.7829,0.9882,456,1982-01..2019-12
+Maturity_Rating_Swap_CorpTax,Primary: Baa − 10Y (Full 1982-2026),spread_baa_10y,corp_tax_rate,0.0343,0.0078,0.0,0.019,0.0495,0.7646,539,1982-01..2026-11
+Maturity_Rating_Swap_PersTax,Primary: Baa − 10Y (Full 1982-2026),spread_baa_10y,pers_top_eff_interest_rate,0.0167,0.006,0.0058,0.0048,0.0285,0.7646,539,1982-01..2026-11
+Maturity_Rating_Swap_CorpTax,Long-End: Baa − 30Y (Full 1982-2026),spread_baa_30y,corp_tax_rate,0.0317,0.0085,0.0002,0.0149,0.0484,0.7029,539,1982-01..2026-11
+Maturity_Rating_Swap_PersTax,Long-End: Baa − 30Y (Full 1982-2026),spread_baa_30y,pers_top_eff_interest_rate,0.0162,0.0061,0.0082,0.0042,0.0281,0.7029,539,1982-01..2026-11
+Maturity_Rating_Swap_CorpTax,Long-End: Baa − 20Y (1993-10+),spread_baa_20y,corp_tax_rate,0.0331,0.0086,0.0001,0.0163,0.0499,0.8046,398,1993-10..2026-11
+Maturity_Rating_Swap_PersTax,Long-End: Baa − 20Y (1993-10+),spread_baa_20y,pers_top_eff_interest_rate,0.034,0.0138,0.014,0.0069,0.0611,0.8046,398,1993-10..2026-11
+Maturity_Rating_Swap_CorpTax,High-Grade: Aaa − 10Y (Full 1982-2026),spread_aaa_10y,corp_tax_rate,0.0238,0.007,0.0007,0.0101,0.0375,0.7346,539,1982-01..2026-11
+Maturity_Rating_Swap_PersTax,High-Grade: Aaa − 10Y (Full 1982-2026),spread_aaa_10y,pers_top_eff_interest_rate,0.0045,0.0047,0.3333,-0.0047,0.0138,0.7346,539,1982-01..2026-11
+Maturity_Rating_Swap_CorpTax,High-Grade Long-End: Aaa − 30Y (Full 1982-2026),spread_aaa_30y,corp_tax_rate,0.0212,0.0067,0.0014,0.0082,0.0342,0.3949,539,1982-01..2026-11
+Maturity_Rating_Swap_PersTax,High-Grade Long-End: Aaa − 30Y (Full 1982-2026),spread_aaa_30y,pers_top_eff_interest_rate,0.004,0.0044,0.359,-0.0046,0.0127,0.3949,539,1982-01..2026-11
+Maturity_Rating_Swap_CorpTax,Default Tier: Baa − Aaa (Full 1982-2026),baa_aaa_spread,corp_tax_rate,0.0105,0.0056,0.062,-0.0005,0.0214,0.7304,539,1982-01..2026-11
+Maturity_Rating_Swap_PersTax,Default Tier: Baa − Aaa (Full 1982-2026),baa_aaa_spread,pers_top_eff_interest_rate,0.0121,0.0041,0.0031,0.0041,0.0201,0.7304,539,1982-01..2026-11
+Controls_And_Windows_Spread,Add VIXCLS control (1990-2026),spread_baa_10y,corp_tax_rate,0.0308,0.0071,0.0,0.0169,0.0446,0.8561,443,1990-01..2026-11
+Controls_And_Windows_Spread,Use statutory pers_top_rate (excl. NIIT),spread_baa_10y,pers_top_rate,0.0226,0.0067,0.0008,0.0094,0.0358,0.7699,539,1982-01..2026-11
+Controls_And_Windows_Spread,Pre-GFC window (1982-2007),spread_baa_10y,corp_tax_rate,0.0509,0.0319,0.1103,-0.0116,0.1135,0.6366,312,1982-01..2007-12
+Controls_And_Windows_Spread,Post-GFC window (2008-2026),spread_baa_10y,corp_tax_rate,0.0306,0.011,0.0053,0.0091,0.0521,0.9173,227,2008-01..2026-11
+Controls_And_Windows_Spread,Pre-COVID window (1982-2019),spread_baa_10y,corp_tax_rate,0.0308,0.0119,0.0094,0.0076,0.054,0.761,456,1982-01..2019-12

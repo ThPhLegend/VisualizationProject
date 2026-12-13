@@ -1,0 +1,32 @@
+{
+  "fisher_wald_base_stat": 525.4985543461378,
+  "fisher_wald_base_pval": 2.6932120620257386e-116,
+  "fisher_wald_tax_stat": 250.17488906392683,
+  "fisher_wald_tax_pval": 2.3785502958469764e-56,
+  "incremental_r2_baa": {
+    "r2_expinf_only": 0.9246,
+    "r2_plus_real_rate": 0.9471,
+    "r2_plus_credit_macro": 0.9818,
+    "r2_plus_taxes_full": 0.9866,
+    "delta_r2_taxes": 0.0048
+  },
+  "incremental_r2_aaa": {
+    "r2_expinf_only": 0.962,
+    "r2_plus_real_rate": 0.9819,
+    "r2_plus_credit_macro": 0.9901,
+    "r2_plus_taxes_full": 0.9921,
+    "delta_r2_taxes": 0.002
+  },
+  "var_decomp_baa": {
+    "total_var": 8.1267,
+    "real_yield_share_pct": 65.03,
+    "expinf_share_pct": 35.65,
+    "spread_share_pct": -0.68
+  },
+  "var_decomp_aaa": {
+    "total_var": 7.1722,
+    "real_yield_share_pct": 70.45,
+    "expinf_share_pct": 38.71,
+    "spread_share_pct": -9.16
+  }
+}
