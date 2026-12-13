@@ -11,7 +11,7 @@ dependencies = [
     "requests>=2.32",
     "scipy>=1.13",
     "statsmodels>=0.14",
-    "streamlit>=1.38",
+    "streamlit>=1.50",
 ]
 
 [tool.uv]
